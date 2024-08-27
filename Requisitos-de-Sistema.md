@@ -57,7 +57,7 @@
 | R40 | O sistema deve permitir a configuração de alertas de cotação por e-mail ou SMS |
 | R41 | O sistema deve permitir envio de ordens de compra e venda atavés da tela de carteira do cliente (comunicação com módulos de OC e OV) |
 
-# Módulo de Introdução ao Usuário
+## Módulo de Introdução ao Usuário
 | ID  | Descrição do Requisito |
 | ------------- | ------------- |
 | R42 | O sistema deve exibir a "guia do iniciante" para novos usuários, que exibe tutoriais e um tour pelas principais funcionalidades da aplicação |
