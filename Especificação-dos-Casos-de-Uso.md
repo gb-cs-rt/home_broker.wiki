@@ -1,7 +1,7 @@
 ### UC-01 Módulo de Cadastro
 | Identificação | UC-01 Módulo de Cadastro |
 |--|--|
-| Descrição | Realizar o cadastro |
+| Descrição | Realizar o cadastro e gestão de dados de cadastro do usuário |
 
 ### UC-02 Módulo de Login
 | Identificação | UC-02 Módulo de Login |
