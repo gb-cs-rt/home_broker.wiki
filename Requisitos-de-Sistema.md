@@ -53,7 +53,7 @@
 | RF38 | O sistema deve permitir a personalização da visualização das cotações (*a definir tipos de personalização) |
 | RF39 | O sistema deve incluir um botão de "negócio rápido" para ações na carteira<br><br> _obs: esse requisito já incorpora o requisito 38 (lista original), pois o botão de negócio rápido será incluído em todas as ações, inclusive as ações que serão exibidas como maior alta e maior baixa. Portanto, o requisito 38 foi removido_ |
 | RF40 | O sistema deve permitir a configuração de alertas de cotação por e-mail ou SMS |
-| RF41 | O sistema deve permitir envio de ordens de compra e venda atavés da tela de carteira do cliente (comunicação com módulos de OC e OV) |
+| RF41 | O sistema deve permitir envio de ordens de compra e venda através da tela de carteira do cliente (comunicação com módulos de OC e OV) |
 
 ## Módulo de Introdução ao Usuário
 | ID  | Descrição do Requisito |
