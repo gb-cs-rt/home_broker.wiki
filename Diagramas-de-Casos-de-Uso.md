@@ -1,4 +1,5 @@
 ## Diagrama de Casos de Uso do Módulo de Cadastro/Login
+![uc_cadastro-login](https://github.com/gb-cs-rt/home_broker/blob/main/diagramas_casos_de_uso/uc_cadastro-login.png)
 
 ### Tabela de Rastreabilidade do Módulo de Cadastro/Login
 | Requisito(s)  | Caso(s) de Uso |
