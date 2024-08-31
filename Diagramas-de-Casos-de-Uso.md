@@ -1,4 +1,6 @@
-## Tabela de Rastreabilidade do Módulo de Cadastro/Login
+## Diagrama de Casos de Uso do Módulo de Cadastro/Login
+
+### Tabela de Rastreabilidade do Módulo de Cadastro/Login
 | Requisito(s)  | Caso(s) de Uso |
 | ------------- | ------------- |
 | RF05, RF06 | UC-01: Identificar-se |
