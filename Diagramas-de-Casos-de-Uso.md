@@ -10,8 +10,11 @@
 | RF06 | UC-04: Recuperar senha |
 | RF07 | UC-05: Alterar senha |
 | RF08 | UC-06: Modificar informações de cadastro |
+***
+## Diagrama de Casos de Uso do Módulo de Ordem de Compra
+![uc_ordem_compra](https://github.com/gb-cs-rt/home_broker/blob/main/diagramas_casos_de_uso/uc_ordem_compra.png)
 
-## Tabela de Rastreabilidade do Módulo de Ordens de Compra
+## Tabela de Rastreabilidade do Módulo de Ordem de Compra
 | Requisito(s)  | Caso(s) de Uso |
 | ------------- | ------------- |
 | RF10, RF14, RF16, RF18, RF19, RF20 | UC-07: Enviar ordem de compra |
