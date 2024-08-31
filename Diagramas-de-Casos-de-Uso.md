@@ -22,8 +22,11 @@
 | RF12 | UC-09: Modificar ordem de compra |
 | RF13 | UC-10: Consultar status da ordem de compra |
 | RF15, RF17 | UC-11: Consultar histórico de ordens de compra |
+***
+## Diagrama de Casos de Uso do Módulo de Ordem de Venda
+![uc_ordem_venda](https://github.com/gb-cs-rt/home_broker/blob/main/diagramas_casos_de_uso/uc_ordem_venda.png)
 
-## Tabela de Rastreabilidade do Módulo de Ordens de Venda
+## Tabela de Rastreabilidade do Módulo de Ordem de Venda
 | Requisito(s)  | Caso(s) de Uso |
 | ------------- | ------------- |
 | RF21, RF25, RF27, RF29, RF30, RF20 | UC-12: Enviar ordem de venda |
