@@ -25,3 +25,16 @@
 | RF24 | UC-14: Consultar status da ordem de venda |
 | RF26, RF28 | UC-15: Consultar histórico de ordens de venda |
 
+
+## Tabela de Rastreabilidade do Módulo de Carteira de Ações
+| Requisito(s)  | Caso(s) de Uso |
+| ------------- | ------------- |
+| RF31, RF34, RF37 | UC-16: Visualizar carteira de ações |
+| RF32 | UC-17: Agrupar ações na carteira |
+| RF33 | UC-18: Visualizar extrato de ações |
+| RF35 | UC-19: Visualizar sugestões de compra e venda de ações |
+| RF36 | UC-20: Consultar gráfico intraday e histórico de ação específica |
+| RF38 | UC-21: Personalizar visualização das cotações |
+| RF39 | UC-22: Negociar ação rapidamente |
+| RF40 | UC-23: Configurar alertas de cotação |
+| RF41 | UC-24: Enviar OC e OV através da carteira de ações |
