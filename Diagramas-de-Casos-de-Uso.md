@@ -38,3 +38,9 @@
 | RF39 | UC-22: Negociar ação rapidamente |
 | RF40 | UC-23: Configurar alertas de cotação |
 | RF41 | UC-24: Enviar OC e OV através da carteira de ações |
+
+## Tabela de Rastreabilidade do Módulo de Introdução ao Usuário
+| Requisito(s)  | Caso(s) de Uso |
+| ------------- | ------------- |
+| RF42 | UC-25: Tour para iniciantes (novos usuários) |
+| RF43 | UC-26: Simular carteira, ordens de compra e ordens de venda |
