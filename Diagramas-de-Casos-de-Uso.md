@@ -34,6 +34,7 @@
 | RF23 | UC-14: Modificar ordem de venda |
 | RF24 | UC-15: Consultar status da ordem de venda |
 | RF26, RF28 | UC-16: Consultar histórico de ordens de venda |
+***
 ## Diagrama de Casos de Uso do Módulo de Ordem de Compra
 ![uc_carteira_acoes](https://github.com/gb-cs-rt/home_broker/blob/main/diagramas_casos_de_uso/uc_carteira_acoes.png)
 
@@ -49,6 +50,9 @@
 | RF39 | UC-23: Negociar ação rapidamente |
 | RF40 | UC-24: Configurar alertas de cotação |
 | RF41 | UC-25: Enviar OC e OV através da carteira de ações |
+***
+## Diagrama de Casos de Uso do Módulo de Introdução ao Usuário
+![uc_introducao_usuario](https://github.com/gb-cs-rt/home_broker/blob/main/diagramas_casos_de_uso/uc_introducao_usuario.png)
 
 ## Tabela de Rastreabilidade do Módulo de Introdução ao Usuário
 | Requisito(s)  | Caso(s) de Uso |
