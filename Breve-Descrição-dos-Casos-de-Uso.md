@@ -1,22 +1,22 @@
 ### UC-01: Identificar-se
 | Identificação | UC-01: Identificar-se |
 |--|--|
-| Descrição | Permite ao usuário identificar-se no sistema utilizando informações previamente cadastradas, como login e senha. |
+| Descrição | Realiza a validação biométrica do usuário |
 
 ### UC-02: Cadastrar-se
 | Identificação | UC-02: Cadastrar-se |
 |--|--|
-| Descrição | Realiza o cadastro inicial do usuário no sistema, incluindo a inserção de dados pessoais e a criação de credenciais de acesso. |
+| Descrição | Realiza o cadastro do usuário no sistema. |
 
 ### UC-03: Logar-se
 | Identificação | UC-03: Logar-se |
 |--|--|
-| Descrição | Facilita o acesso ao sistema através da validação das credenciais do usuário, permitindo a entrada segura no ambiente. |
+| Descrição | Valida as credenciais do usuário e inicia sua sessão |
 
 ### UC-04: Recuperar senha
 | Identificação | UC-04: Recuperar senha |
 |--|--|
-| Descrição | Oferece ao usuário a possibilidade de recuperar sua senha de acesso através de procedimentos de segurança, como envio de e-mail ou SMS. |
+| Descrição | Possibilita que o usuário recupere sua senha de acesso, após identificação |
 
 ### UC-05: Alterar senha
 | Identificação | UC-05: Alterar senha |
@@ -26,12 +26,12 @@
 ### UC-06: Modificar informações de cadastro
 | Identificação | UC-06: Modificar informações de cadastro |
 |--|--|
-| Descrição | Proporciona ao usuário a capacidade de alterar dados cadastrais previamente registrados no sistema, como endereço ou telefone. |
+| Descrição | Permite que o usuário altere seus dados cadastrais, como endereço, telefone, etc. |
 
 ### UC-07: Enviar ordem de compra
 | Identificação | UC-07: Enviar ordem de compra |
 |--|--|
-| Descrição | Permite ao usuário enviar ordens de compra de ações, especificando parâmetros como quantidade e preço desejado. |
+| Descrição | Permite ao usuário enviar ordens de compra de ações, especificando parâmetros como quantidade ou preço desejado, a mercado ou a gatilho, etc. |
 
 ### UC-08: Cancelar ordem de compra
 | Identificação | UC-08: Cancelar ordem de compra |
@@ -51,12 +51,12 @@
 ### UC-11: Consultar histórico de ordens de compra
 | Identificação | UC-11: Consultar histórico de ordens de compra |
 |--|--|
-| Descrição | Oferece uma visão histórica das ordens de compra realizadas pelo usuário, possibilitando o acompanhamento de todas as transações. |
+| Descrição | Oferece uma visão histórica das ordens de compra realizadas pelo usuário. |
 
 ### UC-12: Enviar ordem de venda
 | Identificação | UC-12: Enviar ordem de venda |
 |--|--|
-| Descrição | Permite ao usuário enviar ordens de venda de ações, especificando parâmetros como quantidade e preço desejado. |
+| Descrição | Permite ao usuário enviar ordens de venda de ações, especificando parâmetros como quantidade e preço desejado, a mercado ou gatilho, etc. |
 
 ### UC-13: Cancelar ordem de venda
 | Identificação | UC-13: Cancelar ordem de venda |
@@ -76,17 +76,17 @@
 ### UC-16: Consultar histórico de ordens de venda
 | Identificação | UC-16: Consultar histórico de ordens de venda |
 |--|--|
-| Descrição | Oferece uma visão histórica das ordens de venda realizadas pelo usuário, possibilitando o acompanhamento de todas as transações. |
+| Descrição | Oferece uma visão histórica das ordens de venda realizadas pelo usuário.|
 
 ### UC-17: Visualizar carteira de ações
 | Identificação | UC-17: Visualizar carteira de ações |
 |--|--|
-| Descrição | Permite ao usuário visualizar as ações que compõem sua carteira, com detalhes sobre quantidade, preço de compra e valor atual. |
+| Descrição | Permite ao usuário visualizar as ações que compõem sua carteira. |
 
 ### UC-18: Agrupar ações na carteira
 | Identificação | UC-18: Agrupar ações na carteira |
 |--|--|
-| Descrição | Oferece a funcionalidade de agrupar ações de acordo com critérios personalizados, como setor ou valor de mercado. |
+| Descrição | Oferece a funcionalidade de agrupar ações de acordo com critérios personalizados, como setor, empresa, valor de mercado, tipo, etc. |
 
 ### UC-19: Visualizar extrato de ações
 | Identificação | UC-19: Visualizar extrato de ações |
@@ -101,7 +101,7 @@
 ### UC-21: Consultar gráfico intraday e histórico de ação específica
 | Identificação | UC-21: Consultar gráfico intraday e histórico de ação específica |
 |--|--|
-| Descrição | Permite ao usuário visualizar gráficos intraday e o histórico de preços de ações específicas para apoiar a tomada de decisão. |
+| Descrição | Permite ao usuário visualizar gráficos intraday e o histórico de preços de ações (valor atual, valor de abertura, valor de fechamento, valor de fechamento anterior, valor máximo, valor mínimo). |
 
 ### UC-22: Personalizar visualização das cotações
 | Identificação | UC-22: Personalizar visualização das cotações |
@@ -111,7 +111,7 @@
 ### UC-23: Negociar ação rapidamente
 | Identificação | UC-23: Negociar ação rapidamente |
 |--|--|
-| Descrição | Oferece uma funcionalidade de negociação rápida de ações, permitindo operações ágeis e imediatas conforme as condições do mercado. |
+| Descrição | Possibilidade de negociar a ação rapidamente, como venda da ação ou compra de mais ações do mesmo tipo. |
 
 ### UC-24: Configurar alertas de cotação
 | Identificação | UC-24: Configurar alertas de cotação |
@@ -132,5 +132,3 @@
 | Identificação | UC-27: Simular carteira, ordens de compra e ordens de venda |
 |--|--|
 | Descrição | Proporciona uma ferramenta de simulação que permite ao usuário testar a criação de carteiras e a realização de ordens sem comprometer dinheiro real. |
-
-Se precisar de mais alguma coisa, estou à disposição!
