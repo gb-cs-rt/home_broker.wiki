@@ -1,4 +1,4 @@
-### GGCR - Soy Stocks (S²) Home Broker
+# GGCR - Soy Stocks (S²) Home Broker
 
 Nós da GGCR fomos contratados pela Soy Stocks (S²) para desenvolver um sistema de corretagem próprio que atenda todos os requisitos apresentados.
 
