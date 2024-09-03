@@ -35,7 +35,7 @@
 | RF24 | UC-15: Consultar status da ordem de venda |
 | RF26, RF28 | UC-16: Consultar histórico de ordens de venda |
 ***
-## Diagrama de Casos de Uso do Módulo de Ordem de Compra
+## Diagrama de Casos de Uso do Módulo de Carteira de Ações
 ![uc_carteira_acoes](https://github.com/gb-cs-rt/home_broker/blob/main/diagramas_casos_de_uso/uc_carteira_acoes.png)
 
 ## Tabela de Rastreabilidade do Módulo de Carteira de Ações
