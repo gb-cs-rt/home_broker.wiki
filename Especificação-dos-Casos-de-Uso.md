@@ -1,13 +1,13 @@
 ### UC-01 Identificar-se
-| Identificação | UC-01 Identificar-se |
-|--|--|
-| Função | . |
-| Atores | . |
-| Pré-condição | . |
-| Pós-condição | . |
-| Fluxo Principal | . |
-| Fluxo Alternativo | . |
-| Fluxo de Exceção | . |
+| Identificação  | UC-01 Identificar-se |
+| -------------- | -------------------- |
+| Função         | Realizar a validação biométrica do usuário |
+| Atores         | Usuário |
+| Pré-condição   | O usuário já deve estar cadastrado no sistema |
+| Pós-condição   | O sistema confirma a identidade do usuário e permite o acesso ao sistema |
+| Fluxo Principal| 1. O usuário solicita a identificação biométrica.<br>2. O sistema captura os dados biométricos.<br>3. O sistema verifica os dados biométricos em comparação aos dados cadastrados.<br>4. O sistema autoriza o acesso se a biometria for validada. |
+| Fluxo Alternativo | 2a. Se os dados biométricos estiverem ilegíveis, o sistema solicita que o usuário repita o processo. |
+| Fluxo de Exceção | 3a. Se a biometria não for validada, o sistema nega o acesso e solicita a tentativa de outro método de identificação (senha). |
 
 ### UC-02 Cadastrar-se
 | Identificação | UC-02 Cadastrar-se |
