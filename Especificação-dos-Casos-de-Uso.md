@@ -69,10 +69,10 @@
 |--|--|
 | Função | Permitir ao usuário simular ordens de compra de ações, especificando parâmetros como quantidade, preço desejado, a mercado ou a gatilho, etc., e visualizar o valor da transação. |
 | Atores | Usuário, API B3 |
-| Pré-condição | O usuário deve estar logado no sistema. |
+| Pré-condição | O usuário deve estar logado no sistema e na tela de compra ou da carteira|
 | Pós-condição | A simulação é realizada e exibida ao usuário. |
-| Fluxo Principal | 1. O usuário acessa a opção de simular ordem de compra. <br> 2. O usuário informa os parâmetros da simulação (quantidade de ações, preço, tipo de ordem, etc.). <br> 3. O sistema envia os dados para a API B3 para simulação. <br> 4. A API B3 retorna o resultado da simulação. <br> 5. O sistema exibe o valor estimado da transação e outros detalhes ao usuário. |
-| Fluxo Alternativo | 3a. Se a API B3 não estiver disponível: <br>&nbsp;&nbsp;&nbsp;&nbsp;1. O sistema exibe uma mensagem informando a indisponibilidade temporária da simulação. |
+| Fluxo Principal | 1. O usuário informa os parâmetros da simulação (quantidade de ações, preço, tipo de ordem, etc.). <br> 2. O sistema envia os dados para a API B3 para simulação. <br> 3. A API B3 retorna o resultado da simulação. <br> 4. O sistema exibe o valor estimado da transação e outros detalhes ao usuário. |
+| Fluxo Alternativo | Se o usuário estiver na tela de carteira o cálculo é feita automaticamente com o número total de ações. <br> 2a. Se a API B3 não estiver disponível: <br>&nbsp;&nbsp;&nbsp;&nbsp;1. O sistema exibe uma mensagem informando a indisponibilidade temporária da simulação. |
 | Fluxo de Exceção | 2a. Se o usuário informar dados inválidos: <br>&nbsp;&nbsp;&nbsp;&nbsp;1. O sistema exibe uma mensagem de erro, indicando os campos que precisam ser corrigidos. |
 
 ### UC-08 Efetivar ordem de compra
