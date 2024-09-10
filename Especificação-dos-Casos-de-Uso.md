@@ -36,7 +36,7 @@
 | -------------- | --------------------- |
 | Função         | Possibilitar que o usuário recupere sua senha de acesso, após identificação |
 | Atores         | Usuário |
-| Pré-condição   | O usuário deve informar o e-mail cadastrado no sistema |
+| Pré-condição   | O usuário já deve estar cadastrado no sistema |
 | Pós-condição   | O sistema envia um e-mail com as instruções para recuperação da senha |
 | Fluxo Principal| 1. O usuário acessa a opção de recuperação de senha.<br>2. O usuário insere o e-mail cadastrado.<br>3. O sistema verifica o e-mail informado.<br>4. O sistema envia um e-mail com as instruções para recuperação de senha. |
 | Fluxo Alternativo | 2a. Se o e-mail informado não for encontrado no sistema, o sistema exibe uma mensagem de erro e solicita nova tentativa. |
