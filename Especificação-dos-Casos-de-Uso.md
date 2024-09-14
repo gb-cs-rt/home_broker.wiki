@@ -2,21 +2,21 @@
 | Identificação  | UC-01 Identificar-se |
 | -------------- | -------------------- |
 | Função         | Realizar a validação biométrica do usuário |
-| Atores         | Usuário |
+| Atores         | Usuário, Azure |
 | Pré-condição   | O usuário já deve estar cadastrado no sistema |
 | Pós-condição   | O sistema confirma a identidade do usuário e permite o acesso ao sistema |
-| Fluxo Principal| 1. O usuário solicita a identificação biométrica.<br>2. O sistema captura os dados biométricos.<br>3. O sistema verifica os dados biométricos em comparação aos dados cadastrados.<br>4. O sistema autoriza o acesso se a biometria for validada. |
+| Fluxo Principal| 1. O usuário solicita a identifica para a API de reconhecimento facial (Azure)<br>4. A API (Azure) verifica os dados biométricos em comparação aos dados cadastrados.<br>5. A API autoriza o acesso se a biometria for validada.<br>6. O sistema autoriza a ação solicitada pelo usuário. |
 | Fluxo Alternativo | 2a. Se os dados biométricos estiverem ilegíveis, o sistema solicita que o usuário repita o processo. |
-| Fluxo de Exceção | 3a. Se a biometria não for validada, o sistema nega o acesso e solicita a tentativa de outro método de identificação (senha). |
+| Fluxo de Exceção | 3a. Se a biometria não for validada, o sistema nega o acesso e solicita ao usuário que tente novamente. |
 
 ### UC-02 Cadastrar-se
 | Identificação  | UC-02 Cadastrar-se |
 | -------------- | ------------------ |
 | Função         | Realizar o cadastro do usuário no sistema |
-| Atores         | Usuário |
+| Atores         | Usuário, Azure |
 | Pré-condição   | Não se aplica |
 | Pós-condição   | O sistema cria um novo usuário e envia uma notificação para confirmação do cadastro |
-| Fluxo Principal| 1. O usuário acessa a tela de cadastro.<br>2. O usuário preenche os dados requeridos (nome, e-mail, senha, etc.).<br>3. O sistema valida os dados inseridos.<br>4. O sistema solicita o envio da documentação para conferência.<br>5. Após a validação da documentação, o sistema finaliza o cadastro e envia uma notificação de confirmação ao usuário. |
+| Fluxo Principal| 1. O usuário acessa a tela de cadastro.<br>2. O usuário preenche os dados requeridos (nome, e-mail, senha, etc.).<br>3. O sistema valida os dados inseridos.<br>4. O sistema solicita o envio da documentação para conferência.<br>5. O sistema cadastra a face reconhecida no documento na API de reconhecimento facial (Azure)<br>6. Após a validação da documentação, o sistema finaliza o cadastro e envia uma notificação de confirmação ao usuário. |
 | Fluxo Alternativo | 3a. Se os dados inseridos forem inválidos ou incompletos, o sistema solicita a correção antes de prosseguir. |
 | Fluxo de Exceção | 4a. Se a documentação não for aprovada, o sistema rejeita o cadastro e informa ao usuário. |
 
