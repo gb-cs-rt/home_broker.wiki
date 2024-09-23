@@ -13,7 +13,7 @@
 | Identificação    | UC-02 Cadastrar-se |
 | ---------------- | ------------------ |
 | Função           | Realizar o cadastro do usuário no sistema |
-| Atores           | Usuário |
+| Atores           | Usuário, API de Reconhecimento Facial (Azure)|
 | Pré-condição     | Não se aplica |
 | Pós-condição     | O usuário está registrado no sistema, com documentação e biometria validadas, apto a realizar login |
 | Fluxo Principal  | 1. O usuário acessa a tela de cadastro.<br>2. O usuário preenche os dados requeridos (nome, e-mail, senha, etc.).<br>3. O sistema valida os dados inseridos.<br>4. O sistema solicita o envio da documentação para conferência.<br>5. O usuário envia a documentação necessária.<br>6. O sistema cadastra a face reconhecida no documento na API de reconhecimento facial (Azure).<br>7. **O sistema realiza a identificação biométrica do usuário (Ver UC-01 Identificar-se).**<br>8. Após a validação da documentação e da biometria, o sistema finaliza o cadastro.<br>9. O sistema envia uma notificação de confirmação ao usuário. |
