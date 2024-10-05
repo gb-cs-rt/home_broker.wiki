@@ -233,11 +233,11 @@
 | Identificação    | UC-22 Visualizar sugestões de compra e venda de ações |
 | ---------------- | ----------------------------------------------------- |
 | Função           | Oferecer ao usuário recomendações personalizadas de compra e venda de ações, baseadas em análises de mercado |
-| Atores           | Usuário, Módulo de Análise de Mercado |
+| Atores           | Usuário, API B3 |
 | Pré-condição     | O usuário deve estar logado no sistema e ter visualizado a carteira (Ver UC-19 Visualizar carteira de ações) |
 | Pós-condição     | O usuário recebe sugestões personalizadas de investimento |
-| Fluxo Principal  | 1. **O usuário visualiza a carteira de ações (Ver UC-19 Visualizar carteira de ações).**<br>2. O usuário acessa a opção de visualizar sugestões de compra e venda de ações.<br>3. O sistema solicita ao Módulo de Análise de Mercado as sugestões personalizadas.<br>4. O Módulo de Análise de Mercado processa os dados e retorna as sugestões baseadas no perfil e na carteira do usuário.<br>5. O sistema exibe as sugestões de compra e venda ao usuário. |
-| Fluxo Alternativo | 4a. Se o Módulo de Análise de Mercado não tiver sugestões para o perfil do usuário:<br>&nbsp;&nbsp;&nbsp;&nbsp;1. O sistema exibe uma mensagem informando que não há sugestões disponíveis no momento. |
+| Fluxo Principal  | 1. **O usuário visualiza a carteira de ações (Ver UC-19 Visualizar carteira de ações).**<br>2. O usuário acessa a opção de visualizar sugestões de compra e venda de ações.<br>3. O sistema solicita à API B3 as sugestões personalizadas.<br>4. A API B3 processa os dados e retorna as sugestões baseadas no perfil e na carteira do usuário.<br>5. O sistema exibe as sugestões de compra e venda ao usuário. |
+| Fluxo Alternativo | 4a. Se a API B3 não tiver sugestões para o perfil do usuário:<br>&nbsp;&nbsp;&nbsp;&nbsp;1. O sistema exibe uma mensagem informando que não há sugestões disponíveis no momento. |
 | Fluxo de Exceção  | Não se aplica. |
 ***
 ### UC-23 Consultar gráfico intraday e histórico de ação específica
