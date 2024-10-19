@@ -6,3 +6,6 @@
 
 ## Diagrama de Estados - Classe APIBiometria
 ![DE_APIBiometria](https://github.com/gb-cs-rt/home_broker/blob/main/diagrama_estados/images/diagrama_estados_apibiometria.png)
+
+## Diagrama de Estados - Classe SistemaDeAutenticacao
+![DE_SistemaDeAutenticacao](https://github.com/gb-cs-rt/home_broker/blob/main/diagrama_estados/images/diagrama_estados_sistemadeautenticacao.png)
