@@ -9,3 +9,6 @@
 
 ## Diagrama de Estados - Classe SistemaDeAutenticacao
 ![DE_SistemaDeAutenticacao](https://github.com/gb-cs-rt/home_broker/blob/main/diagrama_estados/images/diagrama_estados_sistemadeautenticacao.png)
+
+## Diagrama de Estados - Classe Ordem (OrdemCompra e OrdemVenda)
+![DE_Ordem](https://github.com/gb-cs-rt/home_broker/blob/main/diagrama_estados/images/diagrama_estados_ordem.png)
