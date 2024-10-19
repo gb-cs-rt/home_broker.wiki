@@ -15,3 +15,5 @@
 
 ## Diagrama de Estados - Classe Carteira
 ![DE_Carteira](https://github.com/gb-cs-rt/home_broker/blob/main/diagrama_estados/images/diagrama_estados_carteira.png)
+
+> _obs: as demais classes não possuem estados relevantes/significativos para representação em diagrama._
