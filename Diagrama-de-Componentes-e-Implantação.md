@@ -1,0 +1,2 @@
+### Para visualizar a imagem com maior resolução, [clique aqui!](https://raw.githubusercontent.com/gb-cs-rt/home_broker/main/diagrama_implantacao_componentes.png)
+![DIC](https://github.com/gb-cs-rt/home_broker/blob/main/diagrama_atividades/images/diagrama_implantacao_componentes.png)
