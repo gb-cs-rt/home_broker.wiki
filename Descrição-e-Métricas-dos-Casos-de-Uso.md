@@ -6,6 +6,11 @@
 | 2    | Faz requisições de leitura para a API B3 (como obter carteira de ações do usuário, sugestões de investimentos, gráficos e histórico das ações). Realiza apenas leitura no banco de dados do usuário e integrações com a API B3 na interface. |
 | 3    | Realiza requisições de escrita/efetivação na API B3 e lida com autenticação de dados biométricos utilizando API de reconhecimento facial. Inclui operações de escrita no banco de dados do usuário (como cadastro, alteração de senha e saldo), além de lidar com transações financeiras. |
 
+| Peso | Descrição das métricas orientadas à quantidade de atores                                                                                         |
+|------|----------------------------------------------------------------------------------------------------|
+| 1    | Somente um ator envolvido no caso de uso (ex.: o próprio usuário realizando ações individuais).   |
+| 2    | Dois ou mais atores envolvidos no caso de uso (ex.: usuário e API B3, ou usuário e API de Reconhecimento Facial).|
+
 
 ### Módulo de Cadastro/Login
 | Identificação                       | Descrição                                                                                       | Peso | Complexidade | Fator Calculado |
