@@ -1,3 +1,12 @@
+### Descrição das Métricas
+
+| Peso | Descrição das métricas orientadas à função                                                                                                                                                                |
+|------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1    | Lida somente com elementos visuais e camada da interface do usuário (UI). Inclui personalizações básicas que não são cruciais para o funcionamento do sistema.         |
+| 2    | Faz requisições de leitura para a API B3 (como obter carteira de ações do usuário, sugestões de investimentos, gráficos e histórico das ações). Realiza apenas leitura no banco de dados do usuário e integrações com a API B3 na interface. |
+| 3    | Realiza requisições de escrita/efetivação na API B3 e lida com autenticação de dados biométricos utilizando API de reconhecimento facial. Inclui operações de escrita no banco de dados do usuário (como cadastro, alteração de senha e saldo), além de lidar com transações financeiras. |
+
+
 ### Módulo de Cadastro/Login
 | Identificação                       | Descrição                                                                                       | Peso | Complexidade | Fator Calculado |
 |-------------------------------------|-------------------------------------------------------------------------------------------------|------|--------------|-----------------|
